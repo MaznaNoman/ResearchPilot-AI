@@ -1,0 +1,141 @@
+{
+  "topic": "AI in av",
+  "generated_at": "2026-12-22T11:57:36.837985+00:00",
+  "paper_count": 8,
+  "papers": [
+    {
+      "openalex_id": "https://openalex.org/W4398254006",
+      "title": "AI in Autonomous Vehicles: Opportunities, Challenges, and Regulatory Implications",
+      "year": 2024,
+      "authors": [
+        "Nirvikar Katiyar",
+        "Abhay Shukla",
+        "Namita Chawla"
+      ],
+      "venue": "Unknown venue",
+      "cited_by_count": 30,
+      "doi": "https://doi.org/10.53555/kuey.v30i4.2373",
+      "abstract": "Artificial intelligence (AI) is poised to revolutionize the automotive industry through the development of fully autonomous vehicles. Self-driving cars powered by AI have the potential to dramatically improve road safety, reduce traffic congestion, increase mobility access, and transform transportation as we know it. However, the deployment of AI in vehicles also presents significant technological challenges that must be overcome, raises complex ethical considerations, and creates novel regulatory issues that policymakers will need to address. This paper provides an overview of the key opportunities and benefits of AI-driven autonomous vehicles, discusses the major challenges and open problems that remain to be solved, and explores the regulatory landscape and policy implications surrounding self-driving cars. We argue that while autonomous vehicle technology is rapidly advancing thanks to breakthroughs in AI, there are still substantial challenges to be overcome before fully self-driving cars can be safely deployed at scale. Policymakers will need to create new regulatory frameworks and standards to govern the testing and deployment of autonomous vehicles, address issues of liability and insurance, ensure safety and security, and promote public trust in the technology. With the right technological developments and policy choices, autonomous vehicles could yield immense benefits to society, but concerted collaboration between industry, academia, and government will be essential to realize this potential",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Investigates opportunities, challenges, and regulatory implications of AI-powered self-driving cars.",
+      "citation_id": "P1"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4391157017",
+      "title": "AI in Autonomous Vehicles",
+      "year": 2024,
+      "authors": [
+        "Sharique Masood Khan"
+      ],
+      "venue": "International Journal of Advanced Research in Science Communication and Technology",
+      "cited_by_count": 5,
+      "doi": "https://doi.org/10.48175/ijarsct-15237",
+      "abstract": "The integration of Artificial Intelligence (AI) in autonomous vehicles represents a transformative leap towards safer, more efficient, and technologically advanced transportation systems. This abstract provides a comprehensive overview of the dynamic landscape where AI converges with autonomous vehicles, examining the synergies, challenges, and far-reaching implications of this groundbreaking integration AI-Powered Perception and Decision-Making: Delving into the technological core, the abstract explores how AI empowers autonomous vehicles with sophisticated perception systems, such as computer vision and sensor fusion. It discusses the role of machine learning algorithms in real-time decision-making, enabling vehicles to adapt to dynamic road conditions and unforeseen circumstances. Challenges in Autonomy: Recognizing the complexity of autonomous systems, the abstract addresses challenges such as handling edge cases, ensuring robustness against adversarial attacks, and navigating regulatory and ethical considerations. It emphasizes the importance of addressing these challenges to foster public trust and acceptance of autonomous vehicles. Human-AI Interaction in Autonomous Vehicles: Examining the interface between humans and AI-driven vehicles, the abstract discusses the importance of designing intuitive and trustworthy communication channels. It explores advancements in natural language processing and gesture recognition, fostering seamless collaboration between humans and autonomous systems. Regulatory Landscape and Ethical Considerations: Recognizing the pivotal role of regulations, the abstract discusses the evolving regulatory landscape for autonomous vehicles. It delves into ethical considerations surrounding AI decisions in critical situations, underscoring the need for a harmonized approach to ensure responsible AI deployment in autonomous driving scenarios.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Directly discusses the integration of AI in autonomous vehicles for perception and decision-making.",
+      "citation_id": "P2"
+    },
+    {
+      "openalex_id": "https://openalex.org/W7143950816",
+      "title": "The Role of AI in Autonomous Vehicles: Challenges and Solutions",
+      "year": 2021,
+      "authors": [
+        "Sarah Johnson"
+      ],
+      "venue": "American Journal of Artificial Intelligence and Neural Networks",
+      "cited_by_count": 1,
+      "doi": "https://doi.org/10.71465/ajainn276",
+      "abstract": "The rapid development of autonomous vehicles (AVs) has sparked immense interest in the potential for artificial intelligence (AI) to revolutionize transportation. This article explores the role of AI in autonomous vehicles, focusing on the key technologies that enable AVs to operate safely and efficiently. It discusses the challenges faced in the development of AVs, including perception, decision-making, and ethical considerations, as well as the potential solutions to these issues. Furthermore, the article examines the future of AI in autonomous vehicles, considering the implications for transportation systems, road safety, and societal impacts",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Explores the role of AI in enabling autonomous vehicles to operate safely and efficiently.",
+      "citation_id": "P3"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4412362393",
+      "title": "AI in Autonomous Vehicles",
+      "year": 2025,
+      "authors": [
+        "Naveen Kumar Kedia",
+        "Sarita Garg",
+        "Yuvraj Singh Rathore",
+        "Tisha Pareek"
+      ],
+      "venue": "National Conference on Information Technology & Digital Application (NCITSA)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.22161/ijaems.ncitsa.2025.48",
+      "abstract": "Artificial Intelligence (AI) plays a critical role in the development of autonomous vehicles. These vehicles use AI to understand their environment, make decisions, and drive without human help. This paper discusses how AI is used in selfdriving cars, the technologies involved, the benefits, and some challenges. From sensors and cameras to deep learning and real-time data processing, AI is changing how we travel. This study highlights how AI can help reduce accidents, improve traffic flow, and offer safe and smart transportation options for the future.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Examines how AI is used in self-driving cars, deep learning, and real-time data processing.",
+      "citation_id": "P4"
+    },
+    {
+      "openalex_id": "https://openalex.org/W7203699042",
+      "title": "AI in Autonomous Vehicles",
+      "year": 2023,
+      "authors": [
+        "Matteo Rossi",
+        "Ivan Moreau",
+        "Marta Dubois"
+      ],
+      "venue": "Bio-QI Journal",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.5281/zenodo.19614692",
+      "abstract": "Autonomous vehicles represent one of the most demanding AI applications, requiring real-time perception, prediction,and planning in safety-critical open-world environments where failure modes can be fatal. This study presents acontrolled evaluation of six perception-prediction-planning architectures -- modular pipeline (detect-track-predict-plan),end-to-end learned (sensor-to-control), hybrid modular-learned, transformer-based BEV perception (BEVFormer),world-model planning (MILE), and neuro-symbolic reasoning -- across four autonomous driving benchmarks: nuScenes3D detection and tracking, Waymo Open motion prediction, CARLA closed-loop driving simulation, and the long-tailcorner case suite (CODA). A total of 2,160 experiments were conducted. BEVFormer achieved the highest nuScenesdetection NDS (56.8 +- 0.4) by fusing multi-camera views into a unified bird's-eye-view representation through spatialcross-attention. The world-model planner (MILE) achieved the highest CARLA driving score (78.4 +- 2.8) by learning apredictive model of scene evolution and planning trajectories through imagination. The modular pipeline achieved thebest interpretability and the highest corner-case detection rate (68.4% on CODA vs. 42.6% for end-to-end), because itsexplicit intermediate representations (detected objects, tracked trajectories) enable targeted failure analysis. End-to-endmodels achieved higher average driving performance (72.8 vs. 68.4 driving score) but showed 2.8x higher catastrophicfailure rate on long-tail scenarios. The sensor suite analysis revealed that LiDAR-camera fusion outperformedcamera-only by 8.4 NDS points but the gap narrowed from 12.6 (2021) to 8.4 (2023) as camera-only methods improved.A practical AV architecture selection guide mapping safety requirements, sensor configuration, and compute budget torecommended approaches is proposed.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Evaluates various AI architectures for perception, prediction, and planning in autonomous vehicles.",
+      "citation_id": "P5"
+    },
+    {
+      "openalex_id": "https://openalex.org/W4392893053",
+      "title": "AI IN AUTONOMOUS VEHICLE: SAFETY AND DECISION-MAKING",
+      "year": 2024,
+      "authors": [],
+      "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.56726/irjmets49861",
+      "abstract": "The integration of Artificial Intelligence (AI) in autonomous vehicles represents a transformative shift in the automotive industry, promising safer and more efficient transportation systems. This research paper investigates the crucial intersection of AI, safety, and decision-making in autonomous vehicles, exploring the challenges, advancements, and ethical considerations that arise as AI takes the wheel. The primary objective of this paper is to provide a comprehensive analysis of the safety implications and decision-making processes associated with AI in autonomous vehicles. As the deployment of autonomous technology becomes more prevalent, understanding the intricacies of AI-driven decision-making and ensuring the safety of passengers, pedestrians, and other road users is paramount. The introductory section sets the stage by outlining the current state of autonomous vehicle technology and the increasing role of AI in shaping their behavior. It highlights the evolution from driver-assistance systems to fully autonomous vehicles, discussing the levels of autonomy defined by standards such as the Society of Automotive Engineers (SAE). Moreover, it touches upon the potential benefits of AI in enhancing road safety, reducing accidents, and optimizing traffic flow.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Investigates the intersection of AI, safety, and decision-making in autonomous vehicles.",
+      "citation_id": "P6"
+    },
+    {
+      "openalex_id": "https://openalex.org/W7131451542",
+      "title": "Application of AI in Autonomous Vehicle",
+      "year": 2025,
+      "authors": [
+        "Junfei Chen"
+      ],
+      "venue": "International Conference on Computer Science and Mechatronics (ICCSM)",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.5220/0014184100004918",
+      "abstract": "In the context of global urbanization, the development of autonomous driving technology is crucial to solving the problems of traffic congestion, frequent accidents, and environmental pollution. This paper analyzes the four core modules of an autonomous driving system: the Localization Module, the Perception Module, the planning and decision-making module, and the control module, and discusses how Artificial Intelligence(AI) can enhance the performance of these modules. The analysis of this paper concludes that AI accurately determines the vehicle's position through sensor data in the positioning module, processes complex data to identify the surrounding environment in the environment awareness module, optimizes the driving strategy in the planning and decision-making module, and translates the decisions into operational commands in the control module. To address the problems of low technology maturity and lack of infrastructure, this paper suggests that enterprises increase technology research and development, and the government formulate relevant regulations and promote infrastructure construction. This study provides valuable references for research and practice in related fields and looks forward to the future development trend of autonomous driving technology.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Analyzes how AI enhances perception, localization, planning, and control modules in autonomous driving.",
+      "citation_id": "P7"
+    },
+    {
+      "openalex_id": "https://openalex.org/W7118189734",
+      "title": "AI in autonomous vehicles: Challenges and future directions",
+      "year": 2026,
+      "authors": [
+        "Liam Wright",
+        "Sofia Müller"
+      ],
+      "venue": "International Journal of Computing and Artificial Intelligence",
+      "cited_by_count": 0,
+      "doi": "https://doi.org/10.33545/27076571.2026.v7.i1a.235",
+      "abstract": "Autonomous vehicles (AVs) represent a ground breaking advancement in the transportation industry, driven by the integration of artificial intelligence (AI) technologies. AI enables vehicles to operate autonomously, utilizing sensors, machine learning, and sophisticated algorithms to navigate complex environments. The rapid evolution of AI in AVs holds the potential to revolutionize road safety, alleviate traffic congestion, and enhance mobility, particularly for individuals with disabilities. However, the deployment of AI-powered AVs introduces several challenges, including technological limitations, regulatory obstacles, and societal acceptance. Technologically, AVs rely on real-time data from sensors such as LiDAR, radar, and cameras to make critical driving decisions. Despite significant advancements, these systems still encounter difficulties in handling unpredictable scenarios, such as adverse weather conditions or rare road events. Moreover, ethical dilemmas associated with decision-making algorithms pose a challenge, as AVs are programmed to make life-and-death decisions in certain circumstances. Regulatory frameworks present another barrier, as existing traffic laws were not designed with autonomous driving in mind. This necessitates new legislation and collaboration between automakers, policymakers, and regulators to ensure that safety standards are met. Additionally, public trust in AI-powered systems remains a considerable hurdle, with concerns regarding privacy, security, and potential job displacement. This paper provides a comprehensive review of the current state of AI in autonomous vehicles, highlighting the key challenges and proposing future directions to address these issues. As AV technology continues to evolve, overcoming these challenges is essential for realizing its full potential.",
+      "evidence_tier": "verified_metadata",
+      "relevance_score": 1.0,
+      "relevance_reason": "Examines challenges and future directions of AI technologies enabling autonomous vehicles.",
+      "citation_id": "P8"
+    }
+  ]
+}
