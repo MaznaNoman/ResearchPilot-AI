@@ -1,4 +1,4 @@
-# ResearcPilot-AI
+# ResearchPilot-AI
 
 Evidence-based multi-agent academic research assistant built with **Python**, **LangGraph**, **Google Gemini (`gemini-2.5-flash`)**, and a custom **OpenAlex MCP server**. It retrieves live papers, filters out weak or off-domain results, tracks inline claims (`[P1]`–`[P8]`), strips unverified citation IDs, exports markdown reports + JSON artifacts, and audits DOIs/abstracts against OpenAlex.
 
